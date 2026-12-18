@@ -51,7 +51,7 @@ Bye, master.
 - **Python 3.12+** (pinned in [`.python-version`](.python-version) and [`pyproject.toml`](pyproject.toml))
 - **[Ollama](https://ollama.com/)** installed and running locally at `http://localhost:11434`
 - **A local Ollama chat model** matching `OLLAMA_MODEL` in [`.env.example`](.env.example) (default: `qwen3.5:4b`)
-- **Kokoro-82M TTS weights** (see note in Setup step 4 below; `src/main.py` initializes `KokoroTTS` at startup)
+- **Kokoro-82M TTS weights** (see the startup note in [Quickstart](#quickstart-windows-11))
 
 ---
 
